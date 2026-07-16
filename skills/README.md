@@ -13,6 +13,7 @@ Pre-built skills for AI agents to operate OKX via the `okx` CLI. Each skill is a
 | [`okx-cex-portfolio`](okx-cex-portfolio/SKILL.md) | Account operations: balances, positions, P&L, fees, fund transfers | Yes |
 | [`okx-cex-bot`](okx-cex-bot/SKILL.md) | Automated strategies: spot/contract grid bots and DCA (Spot & Contract) bots | Yes |
 | [`okx-cex-earn`](okx-cex-earn/SKILL.md) | Earn products: Simple Earn, On-chain staking, Dual Investment (双币赢), AutoEarn | Yes |
+| [`okx-multichain-ai`](okx-multichain-ai/SKILL.md) | Policy-controlled autonomous trading agent for OKX Wallet + Onchain OS: discovery, quote validation, risk-gated execution | User-owned |
 
 ## Requirements
 

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "chains": ["okx-wallet", "onchain-os"],
+  "assets": ["BTC", "ETH", "SOL", "USDT"],
+  "limits": {
+    "trade_size": { "per_order": 500, "per_window": 2000, "window_sec": 3600 },
+    "exposure": { "max_notional": 5000 },
+    "loss": { "max_drawdown": 250 },
+    "slippage": { "max_bps": 50 },
+    "frequency": { "min_spacing_sec": 60 },
+    "liquidity": { "min_depth": 10000 }
+  },
+  "stop_loss": { "enabled": true, "pct": 5 },
+  "take_profit": { "enabled": true, "pct": 10 },
+  "autonomy": "approval-gated"
+}
